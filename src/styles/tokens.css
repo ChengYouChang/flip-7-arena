@@ -1,0 +1,75 @@
+:root {
+  /* Table & Surface Palette — Emerald Baize & Burnished Brass */
+  --felt-light: #1a4f3c;
+  --felt-mid: #12392b;
+  --felt-deep: #0b241b;
+  --felt-rail: #2d1b12;
+  --felt-rail-edge: #4e2f1e;
+
+  --surface-panel: rgba(11, 29, 22, 0.9);
+  --surface-elevated: rgba(18, 44, 34, 0.95);
+  --surface-cream: #f8f2e4;
+  --surface-cream-dim: #ebe1cc;
+  --surface-ink: #1e2320;
+
+  --brass: #d6a23e;
+  --brass-bright: #f0cb72;
+  --brass-deep: #8c651d;
+  --cream: #f6efe2;
+  --cream-muted: rgba(246, 239, 226, 0.72);
+  --cream-subtle: rgba(246, 239, 226, 0.45);
+  --line-subtle: rgba(240, 203, 114, 0.2);
+  --line-strong: rgba(240, 203, 114, 0.5);
+
+  /* Status Semantics */
+  --good: #4bc986;
+  --good-bg: rgba(75, 201, 134, 0.16);
+  --warn: #f0a43c;
+  --warn-bg: rgba(240, 164, 60, 0.16);
+  --danger: #e2584b;
+  --danger-bg: rgba(226, 88, 75, 0.18);
+  --ice: #69c8f2;
+  --ice-bg: rgba(105, 200, 242, 0.18);
+
+  /* Flip 7 Card Value Colors */
+  --card-0: #3d4852;
+  --card-1: #1e7c8c;
+  --card-2: #1f748f;
+  --card-3: #2a7e5a;
+  --card-4: #318049;
+  --card-5: #b87e1d;
+  --card-6: #c96f1d;
+  --card-7: #be3b2e;
+  --card-8: #c6533b;
+  --card-9: #a8424d;
+  --card-10: #2b548f;
+  --card-11: #234378;
+  --card-12: #762849;
+  --card-13: #23282e;
+
+  --card-mod-plus: #b97516;
+  --card-mod-x2: #9b5b10;
+  --card-mod-minus: #8f232c;
+  --card-mod-div2: #5d2129;
+
+  --card-act-freeze: #1c78a8;
+  --card-act-flip: #c9521a;
+  --card-act-shield: #1d7d5e;
+  --card-act-jom: #9b6a15;
+  --card-act-swap: #1a6b73;
+  --card-act-steal: #932744;
+  --card-act-discard: #454b52;
+
+  /* Typography */
+  --font-display: 'Fraunces', 'Noto Sans TC', Georgia, serif;
+  --font-sans: 'DM Sans', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Elevation */
+  --shadow-card: 0 3px 0 rgba(20, 18, 12, 0.25), 0 8px 18px rgba(0, 0, 0, 0.34);
+  --shadow-card-hover: 0 5px 0 rgba(20, 18, 12, 0.22), 0 14px 26px rgba(0, 0, 0, 0.44);
+  --shadow-panel: 0 18px 46px rgba(0, 0, 0, 0.45);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+}
